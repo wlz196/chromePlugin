@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>关键词与上下文助手</title>
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <div id="sidebar-dragbar" style="height:32px;display:flex;align-items:center;justify-content:flex-end;background:rgba(0,0,0,0.05);border-top-left-radius:8px;border-top-right-radius:8px;user-select:none;">
+    <button id="minimize-btn" style="margin-right:8px;cursor:pointer;">收起</button>
+  </div>
+  <div id="sidebar-container">
+    <div class="input-group">
+      <label for="keyword">关键词：</label>
+      <input type="text" id="keyword" />
+    </div>
+    <div class="input-group">
+      <label for="context">上下文：</label>
+      <textarea id="context" rows="6"></textarea>
+    </div>
+    <button id="query-btn">查询</button>
+    <div class="input-group">
+      <label for="output">输出：</label>
+      <textarea id="output" rows="4" readonly></textarea>
+    </div>
+  </div>
+  <script src="sidebar.js"></script>
+</body>
+</html> 
